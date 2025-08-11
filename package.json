@@ -1,0 +1,38 @@
+{
+  "name": "kamus-web-workspace",
+  "version": "1.0.0",
+  "description": "Modern dictionary website with React and Vite",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "install:all": "npm install && cd client && npm install",
+    "clean": "rm -rf node_modules && cd client && rm -rf node_modules"
+  },
+  "keywords": [
+    "dictionary",
+    "react",
+    "vite",
+    "tailwind",
+    "education",
+    "language"
+  ],
+  "author": "LexiPro Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "react-router-dom": "^7.7.1",
+    "swiper": "^11.2.10",
+    "tailwindcss": "^4.1.11"
+  }
+}
